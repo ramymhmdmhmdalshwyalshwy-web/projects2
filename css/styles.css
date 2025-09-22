@@ -1,0 +1,23 @@
+/* أساسي */
+body { font-family: Tahoma, Arial, sans-serif; background: #faf8f8; }
+
+/* Grid of services using CSS Grid */
+.services-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+/* Responsive helpers */
+@media (max-width: 768px) {
+  header nav { display: none; }
+}
+
+/* Cards */
+.card { border: none; }*
+
+/* Simple RTL adjustments */
+.hero h2 { font-weight: 700; }
+
+/* make images fit nicely */
+img { max-width: 100%; height: auto; display: block; }
